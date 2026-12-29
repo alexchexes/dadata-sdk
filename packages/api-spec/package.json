@@ -32,7 +32,7 @@
   "scripts": {
     "build": "pnpm run gen:artifacts",
     "test": "node --import tsx --test ./scripts/official-comparison/*.test.ts ./scripts/official-comparison/operations/*.test.ts ./scripts/official-comparison/normalization/*.test.ts ./scripts/official-comparison/diff/*.test.ts",
-    "type-check": "tsc -p tsconfig.scripts.json --noEmit",
+    "type-check": "tsc -p tsconfig.json --noEmit",
     "gen:schemas": "pnpm exec schema-gen --input ../api-types/schema-types --output ./schemas",
     "gen:bundle": "pnpm exec tsx ./scripts/bundle-openapi.ts ./source/dadata-src.yaml ./dadata.json ./dadata.yaml",
     "gen:artifacts": "pnpm run gen:schemas && pnpm run gen:bundle",
